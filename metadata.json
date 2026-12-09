@@ -1,0 +1,8 @@
+{
+  "name": "LuminaVenues",
+  "description": "Interactive luxury event venue planner with dynamic architectural seating layouts, day-to-night ambiance lighting previews, and live event budget calculation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
